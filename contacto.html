@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - LaMoura</title>
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #F7E9E8;
+            color: #1A1A1A;
+        }
+
+        /* ANIMACIÓN REBOTE LATERAL */
+        @keyframes reboteLateral {
+            0% { transform: translateX(-20px); }
+            50% { transform: translateX(20px); }
+            100% { transform: translateX(-20px); }
+        }
+
+        /* ENCABEZADO */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #FFFFFF;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            height: 60px;
+        }
+
+        .menu a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #C48A9E;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: #D4AF37;
+        }
+
+        /* TÍTULO */
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            font-family: 'Playfair Display', serif;
+            font-size: 50px;
+            color: #C48A9E;
+            animation: reboteLateral 3s ease-in-out infinite;
+        }
+
+        /* GRID DE PRODUCTOS */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+
+        .producto {
+            background-color: #FFFFFF;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform .3s ease;
+        }
+
+        .producto:hover {
+            transform: translateY(-8px);
+        }
+
+        /* FOTOS LADO A LADO */
+        .fotos-lado-a-lado {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .fotos-lado-a-lado img {
+            width: 30%;
+            border-radius: 10px;
+            border: 2px solid #e6e6e6;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            object-fit: cover;
+        }
+
+        .producto h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #C48A9E;
+            margin-top: 15px;
+        }
+
+        .producto p {
+            font-size: 18px;
+            color: #1A1A1A;
+            margin-top: 5px;
+        }
+
+        /* CUADRO DE COLOR DISPONIBLE */
+        .color-disponible {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #f3f3f3;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #444;
+            border: 1px solid #ddd;
+        }
+
+        /* BOTÓN WHATSAPP */
+        .whatsapp {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 20px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 16px;
+            transition: background .3s ease;
+        }
+
+        .whatsapp:hover {
+            background-color: #1EBE5D;
+        }
+
+        /* SECCIÓN DE CONTACTO */
+        .contacto {
+            background-color: #FFFFFF;
+            padding: 40px;
+            text-align: center;
+            margin-top: 40px;
+            border-top: 3px solid #C48A9E;
+        }
+
+        .contacto h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: #C48A9E;
+            margin-bottom: 10px;
+        }
+
+        .texto-contacto {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        .redes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .icono {
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            color: white;
+            transition: 0.3s ease;
+        }
+
+        .instagram { background-color: #E1306C; }
+        .facebook { background-color: #1877F2; }
+        .correo { background-color: #555; }
+
+        .icono:hover {
+            opacity: 0.8;
+        }
+
+        .mensaje-final {
+            font-size: 14px;
+            color: #777;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <img src="logo.png" alt="Logo LaMoura" class="logo">
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- TÍTULO -->
+    <h1>Nuestra Colección</h1>
+
+    <!-- GRID DE PRODUCTOS -->
+    <section class="productos">
+
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="fotos-lado-a-lado">
+                <img src="enterizo1.jpg" alt="Producto 1 imagen 1">
+                <img src="enterizo2.jpg" alt="Producto 1 imagen 2">
+            </div>
+
+            <h3>Enterizo Sieta</h3>
+            <p>$00.000</p>
+            <div class="color-disponible">Color: Blanco</div>
+            <a class="whatsapp" href="https://wa.me/573209697994?text=Hola%20quiero%20comprar%20el%20Enterizo%20Sieta%20de%20LaMoura" target="_blank">Comprar por WhatsApp</a>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="fotos-lado-a-lado">
+                <img src="luz.jpg" alt="Producto 2 imagen 1">
+            </div>
+
+            <h3>Enterizo Luz</h3>
+            <p>$00.000</p>
+            <div class="color-disponible">Color: Amarillo</div>
+            <a class="whatsapp" href="https://wa.me/573209697994?text=Hola%20quiero%20comprar%20el%20Enterizo%20Luz%20de%20LaMoura" target="_blank">Comprar por WhatsApp</a>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="fotos-lado-a-lado">
+                <img src="audaz.jpg" alt="Producto 3 imagen 1">
+                <img src="audaz2.jpg" alt="Producto 3 imagen 2">
+            </div>
+
+            <h3>Camisa Audaz</h3>
+            <p>$00.000</p>
+            <div class="color-disponible">Color: Azul</div>
+            <a class="whatsapp" href="https://wa.me/573209697994?text=Hola%20quiero%20comprar%20la%20Camisa%20Audaz%20de%20LaMoura" target="_blank">Comprar por WhatsApp</a>
+        </div>
+
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO -->
+    <section class="contacto">
+        <h2>Contáctanos</h2>
+
+        <p class="texto-contacto">
+            Si deseas conocer más sobre nuestras prendas, colaboraciones o disponibilidad,
+            puedes escribirnos a través de nuestras redes sociales.
+        </p>
+
+        <div class="redes">
+            <a href="https://www.instagram.com/lamoura04/" target="_blank" class="icono instagram">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" class="icono facebook">Facebook</a>
+            <a href="mailto:lamoura@gmail.com" class="icono correo">Correo</a>
+        </div>
+
+        <p class="mensaje-final">Gracias por apoyar LaMoura — Moda hecha con amor.</p>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaMoura - Moda Elegante</title>
+
+    <!-- Tipografías elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ANIMACIÓN DESLIZAR */
+        @keyframes deslizar {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ANIMACIÓN FADE-IN SUAVE PARA "Elegancia hecha estilo" */
+        @keyframes aparecerSuave {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        /* CONFIGURACIÓN GENERAL */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #F7E9E8;
+            color: #1A1A1A;
+        }
+
+        /* ENCABEZADO */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #FFFFFF;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            height: 60px;
+        }
+
+        .menu a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #C48A9E;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: #D4AF37;
+        }
+
+        /* HERO PRINCIPAL SIN IMAGEN */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 70px;
+            color: #1A1A1A;
+            margin: 0;
+            animation: deslizar 1.3s ease-out;
+        }
+
+        .hero-text p {
+            font-size: 22px;
+            margin-top: 10px;
+            color: #C48A9E;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            animation: aparecerSuave 2s ease-in; /* ANIMACIÓN APLICADA */
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background-color: #C48A9E;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            font-size: 18px;
+        }
+
+        .btn:hover {
+            background-color: #D4AF37;
+        }
+
+        /* SECCIÓN SOBRE LA MARCA */
+        .about {
+            background-color: #FFFFFF;
+            padding: 50px 30px;
+            text-align: center;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+
+        .about h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #C48A9E;
+            font-style: italic;
+        }
+
+        .about p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            margin-top: 15px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <img src="logo.png" alt="Logo LaMoura" class="logo">
+        <nav class="menu">
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>LaMoura</h1>
+            <p>Elegancia hecha estilo</p>
+            <a href="productos.html" class="btn">Ver productos</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE LA MARCA -->
+    <section class="about">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            LaMoura es una tienda de moda femenina elegante, creada para mujeres que buscan estilo, calidad y exclusividad en cada prenda.
+        </p>
+    </section>
+
+</body>
+</html>
+
+
